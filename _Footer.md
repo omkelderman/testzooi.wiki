@@ -1,1 +1,1 @@
-le footer...?? [[Home]] - [[Random-page]]
+[[Home]] - [[Random-page]]
